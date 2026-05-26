@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tqm</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Pantalla inicial -->
+  <div id="mensaje-inicial">
+    <h1>Te quiero ❤</h1>
+  </div>
+
+  <!-- Video de fondo -->
+  <video autoplay muted loop id="video-fondo">
+    <source src="ssstik.io_@the.esperonboydm_1779830246769.mp4" type="video/mp4">
+  </video>
+
+  <!-- Música de fondo -->
+  <audio autoplay loop id="musica">
+    <source src="Milo J - Ama De Mi Sol (Visualizer).mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Contenido principal -->
+  <div class="contenido">
+
+    <img src="Screenshot_20260526_134912_com.google.android.youtube_edit_46723500740786 (1).jpg" alt="Imagen central" class="imagen-central">
+
+    <h2>Tqm enojona, te buscaré más adelante ❤</h2>
+
+  </div>
+
+  <script>
+    // Esperar 5 segundos y ocultar mensaje
+    setTimeout(() => {
+      document.getElementById("mensaje-inicial").style.opacity = "0";
+
+      setTimeout(() => {
+        document.getElementById("mensaje-inicial").style.display = "none";
+      }, 1000);
+
+    }, 5000);
+
+    // Intentar reproducir música automáticamente
+    const musica = document.getElementById("musica");
+
+    window.addEventListener("click", () => {
+      musica.play();
+    });
+  </script>
+<!-- Luces -->
+<div class="luces">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  
+</div>
+</body>
+</html>
